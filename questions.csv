@@ -1,0 +1,26 @@
+question,difficulty,expected_answer,page
+What CSE book is listed for Degree Second Year Third Semester in the document?,easy,Data Structures and Algorithms,1
+Who is the author of Data Structures and Algorithms?,easy,Dr. Ranbir Singh Sanasam,1
+What is the CSE IT Workshop author?,easy,Dr. Hari Prabhat Gupta,1
+Which book covers Basics of Electrical Machines: Theory and Practicals?,easy,Basics of Electrical Machines: Theory and Practicals,1
+What is the title of entry number 7?,easy,Analog Electronic Devices: Theory and Practicals,2
+Which book is listed for Mechanical Engineering as Basic Thermodynamics?,easy,Basic Thermodynamics,2
+Who is the reviewer for Effective Technical Communication?,easy,SMT. Aysha Iqbal Viswamohan,4
+What CSE subject is listed as entry number 27?,easy,Computer Organization & Architecture,6
+What CSE subject is listed as Operating Systems?,easy,Operating Systems,6
+What subject is listed for Civil Engineering as Disaster management?,easy,Disaster management,8
+Which two authors are listed for Analog Electronic Circuits: Theory and Practical?,hard,"Shri Sonti Venu and Dr. Sachin Jain",3
+Who is the reviewer for IT Workshop?,hard,Dr. Sandeep Kumar,1
+Which institution is Dr. Pritee Sharma associated with in Effective Technical Communication?,hard,Indian Institute of Technology Indore,4
+Who are the two authors listed for Fluid Mechanics entry number 23?,hard,"Prof. Shreenivas Londhe and Dr. Pradnya Dixit",5
+Which professor is listed as reviewer for Surerying & Geomatics?,hard,Dr. Raaj Ramsankaran,5
+What CSE book is listed after Operating Systems in the table?,hard,Design & Analysis of Algorithms,6
+Who is the reviewer for Design & Analysis of Algorithms?,hard,Dr. Ravi Shankar Singh,6
+Which CSE subject is listed for Degree Second Year Fourth Semester as entry 41?,hard,Discrete Mathematics,9
+Who are the authors listed for Environmental Sciences?,hard,"Dr. Sirajuddin Ahmed and Dr. Munish Kumar Chandel",8
+Who is the reviewer for Environmental Sciences?,hard,Dr. Munish Kumar Chandel,8
+What programming language is taught in the document?,not-in-document,Not found in document.,0
+What is the campus Wi-Fi capacity mentioned in the document?,not-in-document,Not found in document.,0
+What AI placement percentage is reported in the document?,not-in-document,Not found in document.,0
+What fee structure is given for B.Tech AI and Data Science?,not-in-document,Not found in document.,0
+What industry internship partner is named in the document?,not-in-document,Not found in document.,0
